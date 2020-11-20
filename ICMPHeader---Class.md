@@ -5,6 +5,21 @@ Implements [IHeader interface](https://github.com/MaxBGitHub/Petersilie.Manageme
 
 This class represents a ICMP datagram and can be created by passing a raw ICMP packet to the constructor.
 
+Overview:  
+* [Constructors](#constructors)
+* [Properties](#properties)
+* [Methods](#methods)
+
+***
+
+## Constructors
+```csharp
+public ICMPHeader(byte[] packet)
+```
+> Description: Initializes a new instance of a ICMPHeader object.
+
+***
+
 ## Properties
 
   * [Packet](#packet)
@@ -14,8 +29,6 @@ This class represents a ICMP datagram and can be created by passing a raw ICMP p
   * [Code](#code)
   * [Checksum](#checksum)
   * [Data](#data)
-
-***
 
 ### Packet
 ```csharp
@@ -80,8 +93,6 @@ data from the IPv4 packet that caused the error message.
   * [ToStream](#tostream)
   * [ToByte](#tobyte)
 
-***
-
 ### ToStream
 ```csharp
 public System.IO.Stream ToStream()
@@ -89,10 +100,8 @@ public System.IO.Stream ToStream()
 > Description: Converts the protocol into a System.IO.Stream object.  
 > Returns: System.IO.Stream that contains the raw byte data of the whole datagram.  
 > Example: var icmpStream = icmpHeader.ToStream() as System.IO.MemoryStream;  
-<br />
-<br />
 
-*** 
+<br />
 
 ### ToByte
 ```csharp
@@ -101,11 +110,3 @@ public byte[] ToByte()
 > Description: Converts the protocol into a byte[].  
 > Returns: System.Byte[] that contains the raw byte data of the whole datagram.  
 > Example: byte[] icmpBytes = icmpHeader.ToBytes();  
-
-***
-
-## Constructor
-```csharp
-public ICMPHeader(byte[] packet)
-```
-> Description: Initializes a new instance of a ICMPHeader object.
