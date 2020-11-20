@@ -5,28 +5,51 @@ Every header that is not a Internet Protocol header should implement this interf
 
 ## Properties
 
-> Packet.get() : byte[]
+  * [Packet](#packet)
+  * [Protocol](#protocol)
 
-Raw packet data that contains header bytes.  
+***
+
+### Packet
+```csharp
+byte[] Packet { get; }
+```
+> Description: Raw packet data that contains header bytes and data payload.  
 <br />
 <br />
 
-> Protocol.get() : Petersilie.ManagementTools.NetworkMonitor.Protocol
+***
+ 
+### Protocol
+```csharp
+Protocol Protocol { get; }
+```
+> Description: Protocol enum that can be used in the class that implements this interface to determine which Protocol is beeing implemented.
+<br />
+<br />
 
-Protocol enum to identify the protocol that implements this interface.
-<br />
-<br />
 
 ## Methods
 
-> ToByte() : byte[]
+* [ToByte](#tobyte)
+* [ToStream()](#tostream--)
 
-Function that converts the protocol that implements this interface back into a raw byte stream
+***
+
+### ToByte
+```csharp
+byte[] ToByte()
+```
+> Description: Function that converts the protocol that implements this interface back into a raw byte stream
 <br />
 <br />
 
-> ToStream() : System.IO.Stream
+***
 
-Function that converts the protocol that implements this interface back into a Stream object.
+### ToStream()
+```csharp
+System.IO.Stream ToStream()
+```
+> Description: Function that converts the protocol that implements this interface back into a Stream object.
 
 
