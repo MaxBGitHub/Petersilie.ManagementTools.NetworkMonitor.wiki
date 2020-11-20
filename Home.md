@@ -8,7 +8,7 @@ Petersilie.ManagementTools.NetworkMonitor wiki
 
 ## Classes
 * [Extensions](https://github.com/MaxBGitHub/Petersilie.ManagementTools.NetworkMonitor/wiki/Extensions)
-* ICMPHeader
+* [ICMPHeader](https://github.com/MaxBGitHub/Petersilie.ManagementTools.NetworkMonitor/wiki/ICMPHeader---Class)
 * ICMPTypeCodeMap
 * IPHeaderUtil
 * IPv4Header
