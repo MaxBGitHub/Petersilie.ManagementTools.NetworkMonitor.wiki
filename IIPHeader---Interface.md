@@ -7,18 +7,34 @@ The IIPHeader interface inherits the [IHeader](https://github.com/MaxBGitHub/Pet
 
 ## Properties
 
-> IPVersion.get() : Petersilie.ManagementTools.NetworkMonitor.IPVersion
+  * [IPVersion](#ipversion)
+  * [SourceAddress](#sourceaddress)
+  * [DestinationAddress](#destinationaddress)
 
-IPVersion enum to define which Internet Protocol version the class is representing that inherits from this interface
+***
+
+### IPVersion
+```csharp
+IPVersion IPVersion { get; }
+```
+> Description: IPVersion enum to define which Internet Protocol version the class is representing that inherits from this interface
 <br />
 <br />
 
-> SourceAddress.get() : System.Net.IPAddress
+***
 
-The Source Address field of either a IPv4 protocol or a IPv6 protocol
+### SourceAddress
+```csharp 
+System.Net.IPAddress SourceAddress { get; }
+```
+> Description: The Source Address field of either a IPv4 protocol or a IPv6 protocol
 <br />
 <br />
 
-> DestinationAddress.get() : System.Net.IPAddress
+***
 
-The Destination Address field of either a IPv4 protocol or a IPv6 protocol
+### DestinationAddress
+```csharp
+System.Net.IPAddress DestinationAddress { get; }
+```
+> Description: The Destination Address field of either a IPv4 protocol or a IPv6 protocol
