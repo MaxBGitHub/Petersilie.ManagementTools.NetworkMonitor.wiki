@@ -2,13 +2,13 @@ Every header that is not a Internet Protocol header should implement this interf
 
 ## Properties
 
-> byte[] Packet { get; }  
+> Packet.get() : byte[]
 
 Raw packet data that contains header bytes.  
 <br />
 <br />
 
-> Protocol Protocol { get; }  
+> Protocol.get() : Petersilie.ManagementTools.NetworkMonitor.Protocol
 
 Protocol enum to identify the protocol that implements this interface.
 <br />
@@ -16,13 +16,13 @@ Protocol enum to identify the protocol that implements this interface.
 
 ## Methods
 
-> byte[] ToByte();
+> ToByte() : byte[]
 
 Function that converts the protocol that implements this interface back into a raw byte stream
 <br />
 <br />
 
-> System.IO.Stream ToStream();
+> ToStream() : System.IO.Stream
 
 Function that converts the protocol that implements this interface back into a Stream object.
 
