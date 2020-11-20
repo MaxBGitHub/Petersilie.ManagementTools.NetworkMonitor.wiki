@@ -4,21 +4,21 @@ Petersilie.ManagementTools.NetworkMonitor wiki
 
 ## Interfaces
 * [IHeader](https://github.com/MaxBGitHub/Petersilie.ManagementTools.NetworkMonitor/wiki/IHeader---Interface)
-* IIPHeader : IHeader
+* [IIPHeader](https://github.com/MaxBGitHub/Petersilie.ManagementTools.NetworkMonitor/wiki/IIPHeader---Interface)
 
 ## Classes
 * Extensions
-* ICMPHeader : IHeader
+* ICMPHeader
 * ICMPTypeCodeMap
 * IPHeaderUtil
-* IPv4Header : IIPHeader
-* IPv6Header : IIPHeader
-* MonitorExceptionEventArgs : EventArgs
+* IPv4Header
+* IPv6Header
+* MonitorExceptionEventArgs
 * NetworkMonitor
-* PacketEventArgs : EventArgs
+* PacketEventArgs
 * SocketStateObject
-* TCPHeader : IHeader
-* UDPHeader : IHeader
+* TCPHeader
+* UDPHeader
 
 ## Structs
 * ICMPTypeCodeEntry
