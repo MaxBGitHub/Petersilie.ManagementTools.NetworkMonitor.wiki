@@ -1,3 +1,6 @@
+_File: Petersilie.ManagementTools.NetworkMonitor.IIPHeader.cs_  
+_Namespace: Petersilie.ManagementTools.NetworkMonitor_
+
 This interface should only be inherited of classes that are a implementation of a Internet Protocol.
 
 The IIPHeader interface inherits the [IHeader](https://github.com/MaxBGitHub/Petersilie.ManagementTools.NetworkMonitor/wiki/IHeader---Interface) interface
