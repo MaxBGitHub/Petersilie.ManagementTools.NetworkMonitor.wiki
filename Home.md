@@ -7,7 +7,7 @@ Petersilie.ManagementTools.NetworkMonitor wiki
 * [IIPHeader](https://github.com/MaxBGitHub/Petersilie.ManagementTools.NetworkMonitor/wiki/IIPHeader---Interface)
 
 ## Classes
-* Extensions
+* [Extensions](https://github.com/MaxBGitHub/Petersilie.ManagementTools.NetworkMonitor/wiki/Extensions)
 * ICMPHeader
 * ICMPTypeCodeMap
 * IPHeaderUtil
