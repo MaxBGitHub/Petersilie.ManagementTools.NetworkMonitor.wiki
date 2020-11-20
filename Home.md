@@ -3,7 +3,7 @@ Petersilie.ManagementTools.NetworkMonitor wiki
 # Overview
 
 ## Interfaces
-* IHeader
+* [IHeader](https://github.com/MaxBGitHub/Petersilie.ManagementTools.NetworkMonitor/wiki/IHeader---Interface)
 * IIPHeader : IHeader
 
 ## Classes
