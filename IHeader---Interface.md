@@ -1,5 +1,3 @@
-# IHeader - Interface
-
 Every header that is not a Internet Protocol header should implement this interface.
 
 ## Properties
