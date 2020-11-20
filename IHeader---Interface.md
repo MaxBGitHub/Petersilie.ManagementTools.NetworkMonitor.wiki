@@ -1,3 +1,6 @@
+_File: Petersilie.ManagementTools.NetworkMonitor.IHeader.cs_  
+_Namespace: Petersilie.ManagementTools.NetworkMonitor_
+
 Every header that is not a Internet Protocol header should implement this interface.
 
 ## Properties
