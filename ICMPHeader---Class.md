@@ -48,7 +48,7 @@ public Protocol Protocol { get; } = Protocol.ICMP;
 
 ### TypeCodeDescription
 ```csharp
-public ICMPTypeCodeEntry TypeCodeDescription { get; }
+public string TypeCodeDescription { get; }
 ```
 > Description: Contains the description for the specific combination of type and code for the ICMP datagram.
 
