@@ -8,8 +8,6 @@ Every header that is not a Internet Protocol header should implement this interf
   * [Packet](#packet)
   * [Protocol](#protocol)
 
-***
-
 ### Packet
 ```csharp
 byte[] Packet { get; }
