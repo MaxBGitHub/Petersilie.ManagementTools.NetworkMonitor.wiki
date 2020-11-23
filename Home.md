@@ -21,9 +21,6 @@ Petersilie.ManagementTools.NetworkMonitor wiki
 * TCPHeader
 * UDPHeader
 
-## Structs
-* ICMPTypeCodeEntry
-
 ## Enums
 * ICMPTypeName
 * IPVersion
