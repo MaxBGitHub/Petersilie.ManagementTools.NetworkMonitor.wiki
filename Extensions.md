@@ -41,10 +41,8 @@ static byte LowNibble(this int i)
 > Parameter i: Integer (Int32) of which to get the nibble.  
 > Returns: Lower part nibble of integer (first 4 Bits).  
 > Example: var lowNibble = myInt.LowNibble();  
-<br />
-<br />
 
-***
+<br />
 
 ### HighNibble
 
@@ -65,10 +63,8 @@ static byte HighNibble(this int i)
 > Parameter i: Integer (Int32) of which to get the nibble.  
 > Returns: High part nibble of int (last 4 Bits).  
 > Example: var HighNibble = myInt.HighNibble();  
-<br />
-<br />
 
-***
+<br />
 
 ### AddLowNibble
 
@@ -81,10 +77,8 @@ static byte AddLowNibble(this byte highNibble, byte lowNibble)
 > Parameter lowNibble: The lower part nibble.  
 > Returns: Byte combined of high part and low part nibble.  
 > Example: myHighNibbleByte.AddLowNibble(myLowNibbleByte.LowNibble);  
-<br />
-<br />
 
-***
+<br />
 
 ### AddHighNibble
 ```csharp 
@@ -96,10 +90,8 @@ static byte AddHighNibble(this byte lowNibble, byte highNibble)
 > Parameter highNibble: The higher part nibble.  
 > Returns: Byte combined of low part and high part nibble.  
 > Example: myLowNibbleByte.AddHighNibble(myHighNibbleByte.HighNibble);  
-<br />
-<br />
 
-***
+<br />
 
 ### SetBit
 ```csharp 
@@ -112,10 +104,8 @@ static byte SetBit(this byte b, bool bitValue, int index)
 > Parameter index: The zero based index of the bit which will be set.  
 > Returns: Byte with modified Bit.  
 > Example: myByte.SetBit(False, 0); 
-<br />
-<br /> 
 
-***
+<br />
 
 ### SetBits
 ```csharp 
@@ -129,10 +119,8 @@ static byte SetBits(this byte b, bool bitValue, int startIndex, int endIndex)
 > Parameter endIndex: Zero based end index, this is the last Bit that is set.
 > Returns: Byte with set differently set Bits.  
 > Example: var allBitsZero = myByte.SetBits(false, 0, 7);  
-<br />
-<br />
 
-***
+<br />
 
 ### GetBit
 ```csharp
@@ -144,10 +132,8 @@ static bool GetBit(this byte b, int index)
 > Parameter index: Zero based index of the Bit to get.  
 > Returns: Bit at the specified index as bool.  
 > Example: var bit = myByte.GetBit(3);  
-<br />
-<br />
 
-***
+<br />
 
 ### GetBits
 ```csharp 
@@ -179,10 +165,8 @@ static bool[] GetBits(this int b, int from, int to)
 > Parameter to: Zero based end index (to-1 is last Bit to be included).  
 > Returns: Boolean array with Bits between the two indizes.  
 > Example: var bits = myInt.GetBits(0, 5);  
-<br />
-<br />
 
-***
+<br />
 
 ### AddBits
 ```csharp
@@ -204,10 +188,8 @@ static bool[] AddBits(this bool[] src, bool[] bits)
 > Parameter bits: Array of Bits that is added to source array.  
 > Returns: Source array extended by an array of Bits.  
 > Example: var allBits = myBits.AddBits(myOtherBits);  
-<br />
-<br />
 
-***
+<br />
 
 ### ToInt
 ```csharp
@@ -218,10 +200,8 @@ static int ToInt(this bool[] bits)
 > Parameter bits: Array of Bits that is converted to an integer.  
 > Returns: System.Int32.  
 > Example: int myInt = myBitArray.ToInt();  
-<br />
-<br />
 
-*** 
+<br />
 
 ### ToByte
 ```csharp
