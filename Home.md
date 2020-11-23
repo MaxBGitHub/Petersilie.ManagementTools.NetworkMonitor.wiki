@@ -13,7 +13,7 @@ Petersilie.ManagementTools.NetworkMonitor wiki
 * IPHeaderUtil
 * IPv4Header
 * IPv6Header
-* NestedMap
+* [NestedMap](https://github.com/MaxBGitHub/Petersilie.ManagementTools.NetworkMonitor/wiki/NestedMap---Class)
 * NetworkMonitor
 * PacketErrorEventArgs
 * PacketEventArgs
