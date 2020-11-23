@@ -8,16 +8,15 @@ Every header that is not a Internet Protocol header should implement this interf
   * [Packet](#packet)
   * [Protocol](#protocol)
 
+<br />
+
 ### Packet
 ```csharp
 byte[] Packet { get; }
 ```
 > Description: Raw packet data that contains header bytes and data payload.  
 <br />
-<br />
 
-***
- 
 ### Protocol
 ```csharp
 Protocol Protocol { get; }
@@ -26,13 +25,14 @@ Protocol Protocol { get; }
 <br />
 <br />
 
+***
 
 ## Methods
 
 * [ToByte](#tobyte)
 * [ToStream()](#tostream--)
 
-***
+<br />
 
 ### ToByte
 ```csharp
@@ -40,9 +40,6 @@ byte[] ToByte()
 ```
 > Description: Function that converts the protocol that implements this interface back into a raw byte stream
 <br />
-<br />
-
-***
 
 ### ToStream()
 ```csharp
