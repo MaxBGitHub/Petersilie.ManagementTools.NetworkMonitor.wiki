@@ -1,4 +1,4 @@
-_File: Petersilie.ManagementTools.ICMPHeader.cs_  
+_File: Petersilie.ManagementTools.NetworkMonitor.ICMPHeader.cs_  
 _Namespace: Petersilie.ManagementTools.NetworkMonitor_  
 
 Implements [IHeader interface](https://github.com/MaxBGitHub/Petersilie.ManagementTools.NetworkMonitor/wiki/IHeader---Interface).
