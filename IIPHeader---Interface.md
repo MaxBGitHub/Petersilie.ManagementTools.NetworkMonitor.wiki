@@ -11,27 +11,23 @@ The IIPHeader interface inherits the [IHeader](https://github.com/MaxBGitHub/Pet
   * [SourceAddress](#sourceaddress)
   * [DestinationAddress](#destinationaddress)
 
-***
+<br />
 
 ### IPVersion
 ```csharp
 IPVersion IPVersion { get; }
 ```
 > Description: IPVersion enum to define which Internet Protocol version the class is representing that inherits from this interface
-<br />
-<br />
 
-***
+<br />
 
 ### SourceAddress
 ```csharp 
 System.Net.IPAddress SourceAddress { get; }
 ```
 > Description: The Source Address field of either a IPv4 protocol or a IPv6 protocol
-<br />
-<br />
 
-***
+<br />
 
 ### DestinationAddress
 ```csharp
