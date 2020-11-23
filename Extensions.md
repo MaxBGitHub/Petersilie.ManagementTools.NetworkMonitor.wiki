@@ -22,7 +22,7 @@ These extension methods are only accessible from within the project.
 <br />
 <br />
 
-#### LowNibble
+### LowNibble
 
 ```csharp 
 static byte LowNibble(this byte b)
