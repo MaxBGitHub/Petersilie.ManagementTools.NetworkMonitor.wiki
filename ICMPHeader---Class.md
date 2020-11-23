@@ -10,7 +10,7 @@ Overview:
 * [Properties](#properties)
 * [Methods](#methods)
 
-***
+<br />
 
 ## Constructors
 ```csharp
@@ -29,6 +29,8 @@ public ICMPHeader(byte[] packet)
   * [Code](#code)
   * [Checksum](#checksum)
   * [Data](#data)
+
+<br />
 
 ### Packet
 ```csharp
