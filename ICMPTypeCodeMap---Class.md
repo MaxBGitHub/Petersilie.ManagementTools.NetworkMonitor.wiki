@@ -30,5 +30,5 @@ public static string GetEntry(int type, int code)
 ```csharp
 private static void InitTypeCodeMap()
 ``` 
-> Description: Initializes a new instance of a NestedMap<TKey, TSubKey, TValue> object and 
+> Description: Initializes a new instance of a [NestedMap<TKey, TSubKey, TValue>](https://github.com/MaxBGitHub/Petersilie.ManagementTools.NetworkMonitor/wiki/NestedMap---Class) object and 
 maps all ICMP type/code combinations to a descriptive string.  
