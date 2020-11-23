@@ -9,12 +9,13 @@ Petersilie.ManagementTools.NetworkMonitor wiki
 ## Classes
 * [Extensions](https://github.com/MaxBGitHub/Petersilie.ManagementTools.NetworkMonitor/wiki/Extensions)
 * [ICMPHeader](https://github.com/MaxBGitHub/Petersilie.ManagementTools.NetworkMonitor/wiki/ICMPHeader---Class)
-* ICMPTypeCodeMap
+* [ICMPTypeCodeMap](https://github.com/MaxBGitHub/Petersilie.ManagementTools.NetworkMonitor/wiki/ICMPTypeCodeMap---Class)
 * IPHeaderUtil
 * IPv4Header
 * IPv6Header
-* MonitorExceptionEventArgs
+* NestedMap
 * NetworkMonitor
+* PacketErrorEventArgs
 * PacketEventArgs
 * SocketStateObject
 * TCPHeader
