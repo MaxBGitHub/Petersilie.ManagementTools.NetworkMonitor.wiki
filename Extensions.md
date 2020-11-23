@@ -5,8 +5,6 @@ Contains various extension methods for the native C# byte datatype.
 
 These extension methods are only accessible from within the project.
 
-***
-
 ## Methods
 
   * [LowNibble](#lownibble)
