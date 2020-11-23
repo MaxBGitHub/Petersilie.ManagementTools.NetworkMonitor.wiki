@@ -10,6 +10,8 @@ Class for identifying and parsing a Internet Protocol header from a raw stream o
 * [GetVersion](#getversion)
 * [Parse](#parse)
 
+<br />
+
 ### GetVersion
 ```csharp
 public static IPVersion GetVersion(byte[] packet)
