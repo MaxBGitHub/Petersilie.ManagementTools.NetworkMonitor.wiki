@@ -10,7 +10,7 @@ Petersilie.ManagementTools.NetworkMonitor wiki
 * [Extensions](https://github.com/MaxBGitHub/Petersilie.ManagementTools.NetworkMonitor/wiki/Extensions)
 * [ICMPHeader](https://github.com/MaxBGitHub/Petersilie.ManagementTools.NetworkMonitor/wiki/ICMPHeader---Class)
 * [ICMPTypeCodeMap](https://github.com/MaxBGitHub/Petersilie.ManagementTools.NetworkMonitor/wiki/ICMPTypeCodeMap---Class)
-* IPHeaderUtil
+*  [IPHeaderUtil](https://github.com/MaxBGitHub/Petersilie.ManagementTools.NetworkMonitor/wiki/IPHeaderUtil---Class)
 * IPv4Header
 * IPv6Header
 * [NestedMap](https://github.com/MaxBGitHub/Petersilie.ManagementTools.NetworkMonitor/wiki/NestedMap---Class)
