@@ -6,7 +6,7 @@ Implements [IIPHeader interface](https://github.com/MaxBGitHub/Petersilie.Manage
 This class represents a IPv4 datagram and can be created by passing a raw IPv4 packet to the constructor.
 
 Overview:
-* [Constrcutors](#constructors)
+* [Constructors](#constructors)
 * [Properties](#properties)
 * [Methods](#methods)
 
