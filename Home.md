@@ -14,7 +14,7 @@ Petersilie.ManagementTools.NetworkMonitor wiki
 * [IPv4Header](https://github.com/MaxBGitHub/Petersilie.ManagementTools.NetworkMonitor/wiki/IPv4Header---Class)
 * [IPv6Header](https://github.com/MaxBGitHub/Petersilie.ManagementTools.NetworkMonitor/wiki/IPv6Header---Class)
 * [NestedMap](https://github.com/MaxBGitHub/Petersilie.ManagementTools.NetworkMonitor/wiki/NestedMap---Class)
-* NetworkMonitor
+* [NetworkMonitor](https://github.com/MaxBGitHub/Petersilie.ManagementTools.NetworkMonitor/wiki/NetworkMonitor---Class)
 * PacketErrorEventArgs
 * PacketEventArgs
 * SocketStateObject
